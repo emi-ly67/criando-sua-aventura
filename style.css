@@ -1,0 +1,33 @@
+body {
+    background-color: rgb(37, 37, 102);
+    color: rgb(196, 196, 196);
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+
+}
+
+button{
+    background-color: rgb(104, 107, 240);
+    color: rgb(212, 211, 211);
+    font-family: "Poppins", sans-serif;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+main{
+    text-align: center;
+    max-width: 90%;
+}
+img{
+     max-width: 90%;
+}
